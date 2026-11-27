@@ -69,7 +69,7 @@ function Connexion() {
 
       // Redirection vers le catalogue
       navigate("/catalogue");
-    } catch (error) {
+    } catch {
       setErreur(
         "Impossible de contacter le serveur. Vérifie que le backend est lancé."
       );

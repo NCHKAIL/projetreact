@@ -38,6 +38,8 @@ const euro = (prix) =>
     currency: "EUR",
   });
 
+const annee = new Date().getFullYear();
+
 export default function Catalogue() {
   const navigate = useNavigate();
 
@@ -356,7 +358,7 @@ export default function Catalogue() {
       </section>
 
       <footer className={styles.pied}>
-        © {new Date().getFullYear()} La Boutique
+        © {annee} La Boutique
       </footer>
     </main>
   );
